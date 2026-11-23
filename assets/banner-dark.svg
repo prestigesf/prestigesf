@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">PrestigeSF</title>
+  <desc id="d">PrestigeSF. Nicholle Simon, founder. Software for AI-law compliance and verifiable AI infrastructure.</desc>
+  <style>
+    .w{font:800 168px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-3px;fill:#F2F1EC}
+    .f{font:500 30px 'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#F2F1EC}
+    .m{font:500 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:3px;fill:#B6BAC1}
+    .bar{fill:#FF7A3D;transform-box:fill-box;transform-origin:left center;animation:in 900ms ease-out both}
+    @keyframes in{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:scaleX(1)}}
+    @media (prefers-reduced-motion: reduce){.bar{animation:none}}
+  </style>
+  <rect width="1280" height="360" fill="#0B0C0E"/>
+  <rect class="bar" x="72" y="56" width="112" height="8"/>
+  <text class="w" x="60" y="222">PRESTIGESF</text>
+  <text class="f" x="72" y="280">Nicholle Simon, founder</text>
+  <line x1="72" y1="300" x2="1208" y2="300" stroke="#5A5F68" stroke-width="1"/>
+  <text class="m" x="72" y="330">SAN FRANCISCO · DELAWARE C-CORP</text>
+  <text class="m" x="1208" y="330" text-anchor="end">AI LAW · MCP · PROOF</text>
+</svg>
