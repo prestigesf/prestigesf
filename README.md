@@ -16,7 +16,7 @@
 
 ### What we make
 
-| | |
+| Product | What it does |
 |---|---|
 | **[DeadlineSF](https://deadlinesf.net)** | An AI-law compliance API and newsroom for California rules such as AB 2013 and SB 942. Start with a [free AB 2013 disclosure patch](https://claimfreepatch.netlify.app). Its Zero-Leakage Local Runtime is patent pending. |
 | **[PrestigeMCP](https://prestigemcp.com)** | A gateway for Model Context Protocol servers. It sits between an agent and its tools, trims the tool catalog the model has to read, and passes tool calls through unchanged. |
