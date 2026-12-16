@@ -27,6 +27,18 @@ PrestigeMCP is a gateway for Model Context Protocol servers. It sits between an 
 
 **[Visit prestigemcp.com →](https://prestigemcp.com)**
 
+<p align="center">
+  <img src="assets/github-banner-detective.png" alt="PrestigeSF, San Francisco. Post-quantum cryptography and security. The PrestigeSF detective robot, in a fedora with a red band and red scarf, kneels on rain-wet cable car tracks and studies a glowing teal line through a magnifying glass." width="100%">
+</p>
+
+**PrestigeSF is a San Francisco software company building security and verification tools that leave proof behind.**
+
+## Products
+
+- [PrestigeMCP](https://prestigemcp.com): a gateway for Model Context Protocol servers, with signed receipts.
+- [DeadlineSF](https://deadlinesf.net): AI law and compliance obligations.
+- [BillRosetta](https://billrosetta.com)
+
 ---
 
 <sub>© 2026 PrestigeSF · San Francisco</sub>
