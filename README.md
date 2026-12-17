@@ -35,6 +35,8 @@ PrestigeMCP is a gateway for Model Context Protocol servers. It sits between an 
 - [DeadlineSF](https://deadlinesf.net): AI law and compliance obligations.
 - [BillRosetta](https://billrosetta.com)
 
+**Contact:** [info@deadlinesf.net](mailto:info@deadlinesf.net)
+
 ---
 
 <sub>© 2026 PrestigeSF · San Francisco</sub>
