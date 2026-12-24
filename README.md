@@ -1,42 +1,37 @@
 <p align="center">
-  <img src="assets/prestigesf-detective-banner.webp" alt="PrestigeSF + 11:11 Productions. San Francisco. Post-quantum cryptography and security. Proof, not promises. On the right, a noir detective robot in a fedora with a red band and red scarf kneels on rain-wet cable car tracks, studying a glowing teal line through a magnifying glass, with the Transamerica Pyramid and a cable car behind him." width="100%">
+  <img src="assets/prestigesf-detective-banner.webp" alt="PrestigeSF — San Francisco post-quantum cryptography and security software. Proof, not promises." width="100%">
 </p>
 
-# PrestigeSF + 11:11 Productions
+# PrestigeSF
 
-**San Francisco post-quantum cryptography and security firm.**
+**San Francisco security and verification software.**
 
-We build security infrastructure that leaves proof behind: receipts a counterparty can recompute, and runtimes that keep sensitive data where it already lives.
+We build local-first compliance and agent-infrastructure software that leaves verifiable proof behind—signed records a counterparty can independently recompute, running inside your own environment so sensitive data stays where it lives.
 
 ---
 
-## Proof, not promises
+## Flagship Products
 
-- **Post-quantum signed receipts.** Every engagement can carry a receipt dual-signed with **ML-DSA-65 (FIPS 204)** and **ECDSA P-256**, the NIST post-quantum standard alongside classic elliptic-curve signing.
-- **Local runtime.** **Zero-Leakage Local Runtime: patent pending.** Audits run locally, inside the customer's environment.
-- **Measured token cut.** The measured LangChain tool-schema cut is **11,865 → 2,430 tokens (−79.5%)**.
-- **Verifiable records.** Proof records are kept 10+ years. They are the file a counterparty recomputes, not a court stamp.
+| Product | What It Does | Link |
+| :--- | :--- | :--- |
+| **DeadlineSF** | AI law compliance audits and local-first disclosure systems (CA AB 2013, SB 942, EU AI Act) with verifiable proof records. | [deadlinesf.net →](https://deadlinesf.net) |
+| **PrestigeMCP** | Local gateway for Model Context Protocol servers that cuts tool-schema token load (measured **11,865 → 2,430 tokens, −79.5%** on LangChain) while forwarding `tools/call` byte for byte. | [prestigemcp.com →](https://prestigemcp.com) |
+
+---
+
+## Proof, Not Promises
+
+- **Post-quantum signed receipts:** Every engagement can carry a receipt dual-signed with **ML-DSA-65 (FIPS 204)** and **ECDSA P-256**.
+- **Local-first runtime:** Audits and gateways run inside the customer's environment—no shipping private data to third-party servers.
+- **Verifiable records:** Proof records are built to stay independently recomputable for 10+ years.
+- **Direct engineering access:** No generic chatbots—enterprise inquiries go straight to our team.
 
 <p align="center">
-  <img src="assets/detective-housecall.webp" alt="The PrestigeSF detective robot stands on the front steps of a San Francisco Victorian house at night, opening a leather case that releases a glowing green leaf, with the Transamerica Pyramid lit in the fog behind." width="100%">
+  <img src="assets/detective-housecall.webp" alt="PrestigeSF detective robot on San Francisco Victorian steps at night." width="100%">
 </p>
-
-## PrestigeMCP
-
-PrestigeMCP is a gateway for Model Context Protocol servers. It sits between an agent and its tools, trims the tool catalog the model has to read, and forwards `tools/call` byte for byte. Every PrestigeMCP receipt carries ML-DSA-65 + ECDSA signatures.
-
-**[Visit prestigemcp.com →](https://prestigemcp.com)**
-
-**PrestigeSF is a San Francisco software company building security and verification tools that leave proof behind.**
-
-## Products
-
-- [PrestigeMCP](https://prestigemcp.com): a gateway for Model Context Protocol servers, with signed receipts.
-- [DeadlineSF](https://deadlinesf.net): AI law and compliance obligations.
-- [BillRosetta](https://billrosetta.com)
-
-**Contact:** [info@deadlinesf.net](mailto:info@deadlinesf.net)
 
 ---
 
-<sub>© 2026 PrestigeSF · San Francisco</sub>
+**Enterprise inquiries:** [info@deadlinesf.net](mailto:info@deadlinesf.net)
+
+<sub>© 2026 PrestigeSF · San Francisco, CA</sub>
